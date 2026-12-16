@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Prathiksha P Shetty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@600;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="bar">
+ <a class="logo" href="index.html">Prathiksha P Shetty</a>
+ <nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul></nav>
+ <div class="tools"><button class="ghost" id="theme-btn" type="button">Theme</button><button class="ghost" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button></div>
+</div></header>
+<main>
+<h1>Contact</h1>
+<p class="lead">Send a message and I'll reply by email.</p>
+<form id="contact-form" novalidate>
+ <label>Name<input id="name" type="text" autocomplete="name"><span class="err" id="name-err"></span></label>
+ <label>Email<input id="email" type="email" autocomplete="email"><span class="err" id="email-err"></span></label>
+ <label>Message<textarea id="message" rows="5"></textarea><span class="err" id="msg-err"></span></label>
+ <div><button type="submit">Send message</button></div>
+ <p id="status" role="status"></p>
+</form>
+</main>
+<footer>&copy; 2026 Prathiksha P Shetty</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

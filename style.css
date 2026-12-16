@@ -1,0 +1,51 @@
+:root{--bg:#f6f4ef;--surface:#fff;--ink:#1d2433;--muted:#5d6577;--accent:#0b6e74;--line:#d9d6cc;--accent-soft:#dff0f0}
+[data-theme="dark"]{--bg:#12161f;--surface:#1b212e;--ink:#eceef3;--muted:#a0a8ba;--accent:#5fd0d6;--line:#2c3446;--accent-soft:#1d3a3f}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 "Work Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:"Spectral",Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5vw,3.4rem)}h2{font-size:1.6rem;border-bottom:2px solid var(--accent);padding-bottom:.25em;display:inline-block}
+a{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.bar{max-width:980px;margin:auto;padding:.7rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{font-family:"Spectral",serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--ink)}
+nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--muted);padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.active{color:var(--ink);border-color:var(--accent)}
+.tools{display:flex;gap:.5rem}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:#fff;padding:.5rem 1.1rem;border-radius:4px;text-decoration:none;display:inline-block}
+[data-theme="dark"] button,[data-theme="dark"] .btn{color:#10151d}
+.ghost{background:transparent;color:var(--accent)}
+#menu-btn{display:none}
+main{max-width:980px;margin:auto;padding:2.5rem 1.2rem 4rem}
+.hero{display:grid;grid-template-columns:200px 1fr;gap:2.5rem;align-items:center;padding:1rem 0 2rem}
+.photo{width:200px;height:200px;border-radius:50%;background:var(--accent-soft);border:4px solid var(--accent);display:grid;place-items:center;font:700 3.5rem "Spectral",serif;color:var(--accent)}
+.photo img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.lead{color:var(--muted);max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:1.5rem 0}
+.fact{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);padding:.9rem 1rem}
+.fact b{display:block;font-family:"Spectral",serif;font-size:1.2rem}.fact span{color:var(--muted);font-size:.9rem}
+section{margin-bottom:2.5rem}
+.entry{display:grid;grid-template-columns:150px 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.entry time{color:var(--muted);font-size:.95rem}.entry h3{margin:0;font-size:1.15rem}.entry p{margin:.3rem 0 0}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line)}
+th,td{text-align:left;padding:.7rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:34%;background:var(--accent-soft);font-weight:600}
+.skill{margin:.8rem 0}.skill div{display:flex;justify-content:space-between;font-size:.95rem}
+.track{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--accent);transition:width 1s ease}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
+.tags li{background:var(--accent-soft);padding:.2rem .8rem;border-radius:99px;font-size:.92rem}
+form{display:grid;gap:1rem;max-width:560px}
+label{display:grid;gap:.3rem;font-weight:500}
+input,textarea{font:inherit;padding:.6rem;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)}
+.err{color:#b3261e;font-size:.88rem;min-height:1em}[data-theme="dark"] .err{color:#ff8a80}
+#status{font-weight:600;color:var(--accent)}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
+@media(max-width:720px){
+ #menu-btn{display:inline-block}
+ nav{position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);display:none}
+ nav.open{display:block}nav ul{flex-direction:column;padding:1rem 1.2rem;gap:.6rem}
+ .hero,.entry{grid-template-columns:1fr}.photo{width:140px;height:140px;font-size:2.4rem}
+}
+@media print{header,footer,.tools,.noprint{display:none}body{background:#fff;color:#000}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
